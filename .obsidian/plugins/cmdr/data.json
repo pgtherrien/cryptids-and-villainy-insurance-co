@@ -1,0 +1,85 @@
+{
+  "confirmDeletion": true,
+  "showAddCommand": true,
+  "debug": false,
+  "editorMenu": [],
+  "fileMenu": [],
+  "leftRibbon": [
+    {
+      "id": "quickadd:choice:c28e24e6-687f-4087-9f3a-3d3c8cdb4867",
+      "icon": "user",
+      "name": "New Character",
+      "mode": "any"
+    },
+    {
+      "id": "quickadd:choice:7cabdd9c-c15d-499f-93d0-7c0a485913a5",
+      "icon": "key",
+      "name": "New Item",
+      "mode": "any"
+    },
+    {
+      "id": "quickadd:choice:a7d74f26-e0ae-4e9f-bed6-3c2b7e6e6219",
+      "icon": "check",
+      "name": "New Quest",
+      "mode": "any"
+    },
+    {
+      "id": "quickadd:choice:0e2a75a4-3e1f-4925-81b0-d12bd690dcce",
+      "icon": "dice-5",
+      "name": "New Session",
+      "mode": "any"
+    },
+    {
+      "id": "quickadd:choice:0404f870-83fb-40cf-9fb3-be5a3a67c43c",
+      "icon": "lucide-users",
+      "name": "New Group",
+      "mode": "any"
+    },
+    {
+      "id": "quickadd:choice:8e289832-8da6-4117-9a1c-ba93346ea4a7",
+      "icon": "lucide-home",
+      "name": "New Building",
+      "mode": "any"
+    },
+    {
+      "id": "quickadd:choice:6dd42978-1a82-4be5-a3ae-55465d2e7bbb",
+      "icon": "lucide-castle",
+      "name": "New City",
+      "mode": "any"
+    }
+  ],
+  "rightRibbon": [],
+  "titleBar": [],
+  "statusBar": [],
+  "pageHeader": [],
+  "macros": [],
+  "explorer": [],
+  "hide": {
+    "statusbar": [
+      "hide-folders",
+      "editor-status"
+    ],
+    "leftRibbon": [
+      "Open today's daily note",
+      "Advanced Tables Toolbar",
+      "Templater",
+      "Open trash explorer",
+      "Open command palette",
+      "Insert Callout",
+      "Janitor: scan vault",
+      "Toggle custom sorting",
+      "Open quick switcher"
+    ]
+  },
+  "spacing": 8,
+  "advancedToolbar": {
+    "rowHeight": 48,
+    "rowCount": 1,
+    "spacing": 0,
+    "buttonWidth": 48,
+    "columnLayout": false,
+    "mappedIcons": [],
+    "tooltips": false,
+    "heightOffset": 0
+  }
+}

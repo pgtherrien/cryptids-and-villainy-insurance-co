@@ -1,0 +1,321 @@
+body {
+	/* ----------------------------------------------------- */
+	/* ------------------OBSIDIAN CSS----------------------- */
+	/* ----------------------------------------------------- */
+	--metadata-display-reading: none;
+
+	.theme-light,
+	.theme-dark {
+		--popover-width: 650px;
+	}
+
+	.dialogue-plugin-comment {
+		margin: 10px 0;
+	}
+
+	.dialogue-plugin-message {
+		margin: 10px 0;
+	}
+
+	.obsidian-banner-wrapper {
+		margin-top: 0px;
+		padding-top: 0px;
+	}
+
+	.mod-header:has(+ .obsidian-banner-wrapper) {
+		margin-top: var(--banner-height);
+	}
+
+	/* ----------------------------------------------------- */
+	/* ------------------SHARED CSS----------------------- */
+	/* ----------------------------------------------------- */
+	.callout {
+		margin-bottom: 0px !important;
+		margin-top: 0px !important;
+	}
+
+	.file_centered {
+		.inline-title {
+			text-align: center;
+		}
+	}
+
+	.dataview-cards {
+		.block-language-dataview {
+			.table-view-table {
+				thead {
+					tr {
+						display: none;
+					}
+				}
+
+				tbody {
+					display: grid;
+					grid-template-columns: repeat(3, 1fr);
+					grid-gap: 10px;
+					vertical-align: middle;
+
+					tr {
+						display: grid;
+						align-content: flex-start;
+						margin: 0;
+						padding: 10px;
+						border-collapse: collapse;
+						border-image-outset: 0;
+						border-image-repeat: stretch;
+						border-image-slice: 100%;
+						border-image-source: none;
+						border-image-width: 1;
+						border: 2px solid rgba(0, 0, 0, 0.3);
+						box-shadow: var(--shadow-ml, var(--input-shadow));
+
+						td {
+							text-align: center;
+						}
+					}
+				}
+			}
+		}
+	}
+
+	.dataview-list {
+		.dataview-list-title {
+			display: flex;
+			justify-content: center;
+
+			a {
+				font-weight: bold;
+			}
+		}
+
+		.block-language-dataview {
+			list-style: none;
+
+			li {
+				border-bottom-color: rgba(0, 0, 0, 0.3);
+				border-bottom-style: solid;
+				border-bottom-width: 2px;
+				border-collapse: collapse;
+				border-image-outset: 0;
+				border-image-repeat: stretch;
+				border-image-slice: 100%;
+				border-image-source: none;
+				border-image-width: 1;
+				border-left-color: rgba(0, 0, 0, 0.3);
+				border-left-style: solid;
+				border-left-width: 2px;
+				border-right-color: rgba(0, 0, 0, 0.3);
+				border-right-style: solid;
+				border-right-width: 2px;
+				border-top-color: rgba(0, 0, 0, 0.3);
+				border-top-style: solid;
+				border-top-width: 2px;
+				box-shadow: var(--shadow-ml, var(--input-shadow));
+				margin: 10px 0;
+				padding: 15px;
+			}
+		}
+	}
+
+	.dataview-simple-list {
+		div[data-callout="info"]>.callout-content>ul {
+			list-style-type: none;
+		}
+
+		.list-view-ul {
+			list-style-type: none;
+		}
+	}
+
+	.grid {
+		div[data-callout="column"]>.callout-content>p {
+			display: none;
+		}
+	}
+
+	/* ----------------------------------------------------- */
+	/* ---------------DIGITAL GARDEN CSS-------------------- */
+	/* ----------------------------------------------------- */
+	.content {
+		max-width: 90%;
+	}
+
+	.filetree-sidebar {
+		width: 350px;
+	}
+
+	.banner {
+		height: 420px;
+		width: 100%;
+		display: block;
+		position: absolute;
+		top: 0;
+		bottom: 0;
+		right: 0;
+		left: 0;
+		overflow: hidden;
+		mask-image: linear-gradient(to bottom, black 50%, transparent);
+	}
+
+	.banner-header {
+		box-sizing: border-box;
+		display: block;
+		margin-top: 420px;
+	}
+
+	.banner-image {
+		height: 420px;
+		width: 100%;
+		position: relative;
+		object-fit: cover;
+	}
+
+	/* CUSTOM CALLOUTS */
+	.callout[data-callout="character"] {
+		--callout-color: 1, 137, 223;
+		--callout-icon: lucide-user;
+	}
+
+	.callout[data-callout="date"] {
+		--callout-color: 115, 167, 202;
+		--callout-icon: lucide-calendar-days;
+	}
+
+	.callout[data-callout="item"] {
+		--callout-color: 68, 207, 110;
+		--callout-icon: lucide-key;
+	}
+
+	.callout[data-callout="levelup"] {
+		--callout-color: 225, 221, 0;
+		--callout-icon: lucide-arrow-big-up;
+	}
+
+	.callout[data-callout="location"] {
+		--callout-color: 83, 223, 221;
+		--callout-icon: lucide-map;
+	}
+
+	.callout[data-callout="negative"] {
+		--callout-color: 251, 70, 76;
+		--callout-icon: lucide-thumbs-down;
+	}
+
+	.callout[data-callout="positive"] {
+		--callout-color: 68, 207, 110;
+		--callout-icon: lucide-thumbs-up;
+	}
+}
+
+/* CUSTOM ICONS */
+body.title-note-icon .cm-s-obsidian>header>h1[data-note-icon="building"]::before,
+body.filetree-note-icon .filename[data-note-icon="building"]::before,
+body.links-note-icon .internal-link[data-note-icon="building"]::before,
+body.backlinks-note-icon .backlink[data-note-icon="building"]::before {
+	background-image: url(/img/building.svg);
+	margin-right: 5px;
+}
+
+body.title-note-icon .cm-s-obsidian>header>h1[data-note-icon="character"]::before,
+body.filetree-note-icon .filename[data-note-icon="character"]::before,
+body.links-note-icon .internal-link[data-note-icon="character"]::before,
+body.backlinks-note-icon .backlink[data-note-icon="character"]::before {
+	background-image: url(/img/character.svg);
+	margin-right: 5px;
+}
+
+body.title-note-icon .cm-s-obsidian>header>h1[data-note-icon="city"]::before,
+body.filetree-note-icon .filename[data-note-icon="city"]::before,
+body.links-note-icon .internal-link[data-note-icon="city"]::before,
+body.backlinks-note-icon .backlink[data-note-icon="city"]::before {
+	background-image: url(/img/city.svg);
+	margin-right: 5px;
+}
+
+body.title-note-icon .cm-s-obsidian>header>h1[data-note-icon="creature"]::before,
+body.filetree-note-icon .filename[data-note-icon="creature"]::before,
+body.links-note-icon .internal-link[data-note-icon="creature"]::before,
+body.backlinks-note-icon .backlink[data-note-icon="creature"]::before {
+	background-image: url(/img/creature.svg);
+	margin-right: 5px;
+}
+
+body.title-note-icon .cm-s-obsidian>header>h1[data-note-icon="droid"]::before,
+body.filetree-note-icon .filename[data-note-icon="droid"]::before,
+body.links-note-icon .internal-link[data-note-icon="droid"]::before,
+body.backlinks-note-icon .backlink[data-note-icon="droid"]::before {
+	background-image: url(/img/droid.svg);
+	margin-right: 5px;
+}
+
+body.title-note-icon .cm-s-obsidian>header>h1[data-note-icon="faction"]::before,
+body.filetree-note-icon .filename[data-note-icon="faction"]::before,
+body.links-note-icon .internal-link[data-note-icon="faction"]::before,
+body.backlinks-note-icon .backlink[data-note-icon="faction"]::before {
+	background-image: url(/img/faction.svg);
+	margin-right: 5px;
+}
+
+body.title-note-icon .cm-s-obsidian>header>h1[data-note-icon="home"]::before,
+body.filetree-note-icon .filename[data-note-icon="home"]::before,
+body.links-note-icon .internal-link[data-note-icon="home"]::before,
+body.backlinks-note-icon .backlink[data-note-icon="home"]::before {
+	background-image: url(/img/home.svg);
+	margin-right: 5px;
+}
+
+body.title-note-icon .cm-s-obsidian>header>h1[data-note-icon="item"]::before,
+body.filetree-note-icon .filename[data-note-icon="item"]::before,
+body.links-note-icon .internal-link[data-note-icon="item"]::before,
+body.backlinks-note-icon .backlink[data-note-icon="item"]::before {
+	background-image: url(/img/item.svg);
+	margin-right: 5px;
+}
+
+body.title-note-icon .cm-s-obsidian>header>h1[data-note-icon="planet"]::before,
+body.filetree-note-icon .filename[data-note-icon="planet"]::before,
+body.links-note-icon .internal-link[data-note-icon="planet"]::before,
+body.backlinks-note-icon .backlink[data-note-icon="planet"]::before {
+	background-image: url(/img/planet.svg);
+	margin-right: 5px;
+}
+
+body.title-note-icon .cm-s-obsidian>header>h1[data-note-icon="quest"]::before,
+body.filetree-note-icon .filename[data-note-icon="quest"]::before,
+body.links-note-icon .internal-link[data-note-icon="quest"]::before,
+body.backlinks-note-icon .backlink[data-note-icon="quest"]::before {
+	background-image: url(/img/quest.svg);
+	margin-right: 5px;
+}
+
+body.title-note-icon .cm-s-obsidian>header>h1[data-note-icon="session"]::before,
+body.filetree-note-icon .filename[data-note-icon="session"]::before,
+body.links-note-icon .internal-link[data-note-icon="session"]::before,
+body.backlinks-note-icon .backlink[data-note-icon="session"]::before {
+	background-image: url(/img/session.svg);
+	margin-right: 5px;
+}
+
+body.title-note-icon .cm-s-obsidian>header>h1[data-note-icon="ship"]::before,
+body.filetree-note-icon .filename[data-note-icon="ship"]::before,
+body.links-note-icon .internal-link[data-note-icon="ship"]::before,
+body.backlinks-note-icon .backlink[data-note-icon="ship"]::before {
+	background-image: url(/img/ship.svg);
+	margin-right: 5px;
+}
+
+body.title-note-icon .cm-s-obsidian>header>h1[data-note-icon="skull"]::before,
+body.filetree-note-icon .filename[data-note-icon="skull"]::before,
+body.links-note-icon .internal-link[data-note-icon="skull"]::before,
+body.backlinks-note-icon .backlink[data-note-icon="skull"]::before {
+	background-image: url(/img/skull.svg);
+	margin-right: 5px;
+}
+
+body.title-note-icon .cm-s-obsidian>header>h1[data-note-icon="station"]::before,
+body.filetree-note-icon .filename[data-note-icon="station"]::before,
+body.links-note-icon .internal-link[data-note-icon="station"]::before,
+body.backlinks-note-icon .backlink[data-note-icon="station"]::before {
+	background-image: url(/img/station.svg);
+	margin-right: 5px;
+}

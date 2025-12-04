@@ -1,0 +1,85 @@
+{
+  "callouts": {
+    "custom": [
+      "character",
+      "item",
+      "positive",
+      "negative",
+      "location",
+      "date",
+      "levelup",
+      "dice-rolls"
+    ],
+    "settings": {
+      "character": [
+        {
+          "changes": {
+            "icon": "lucide-user",
+            "color": "1, 137, 223"
+          }
+        }
+      ],
+      "item": [
+        {
+          "changes": {
+            "icon": "lucide-key",
+            "color": "68, 207, 110"
+          }
+        }
+      ],
+      "positive": [
+        {
+          "changes": {
+            "icon": "lucide-thumbs-up",
+            "color": "68, 207, 110"
+          }
+        }
+      ],
+      "negative": [
+        {
+          "changes": {
+            "icon": "lucide-thumbs-down",
+            "color": "251, 70, 76"
+          }
+        }
+      ],
+      "location": [
+        {
+          "changes": {
+            "icon": "lucide-map",
+            "color": "83, 223, 221"
+          }
+        }
+      ],
+      "date": [
+        {
+          "changes": {
+            "icon": "lucide-calendar-days",
+            "color": "115, 167, 202"
+          }
+        }
+      ],
+      "levelup": [
+        {
+          "changes": {
+            "icon": "lucide-arrow-big-up",
+            "color": "255, 211, 0"
+          }
+        }
+      ],
+      "dice-rolls": [
+        {
+          "changes": {
+            "icon": "lucide-hexagon",
+            "color": "168, 130, 255"
+          }
+        }
+      ]
+    }
+  },
+  "calloutDetection": {
+    "obsidian": true,
+    "theme": true,
+    "snippet": true
+  }
+}

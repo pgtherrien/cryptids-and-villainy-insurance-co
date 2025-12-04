@@ -1,0 +1,19 @@
+{
+  "accentColor": "#4c79cd",
+  "enabledCssSnippets": [
+    "inlineAdmonitionsPluginReadOnly",
+    "style",
+    "S - Callouts",
+    "S - Checkboxes",
+    "S - Dataview Cards",
+    "S - Embed Adjustments",
+    "S - Encoded Fonts",
+    "S - Encoded Icons",
+    "S - External Link Icons",
+    "S - Images Adjustments"
+  ],
+  "cssTheme": "Atom",
+  "theme": "obsidian",
+  "showViewHeader": true,
+  "showRibbon": true
+}

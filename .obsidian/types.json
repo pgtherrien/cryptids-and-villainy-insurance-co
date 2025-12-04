@@ -1,0 +1,26 @@
+{
+  "types": {
+    "aliases": "aliases",
+    "cssclasses": "multitext",
+    "tags": "tags",
+    "groups": "multitext",
+    "ryan1": "number",
+    "ryan20": "number",
+    "kat1": "number",
+    "kat20": "number",
+    "peter1": "number",
+    "peter20": "number",
+    "zach1": "number",
+    "zach20": "number",
+    "matt20": "number",
+    "matt1": "number",
+    "ty1": "number",
+    "dg-publish": "checkbox",
+    "dg-home": "checkbox",
+    "banner": "text",
+    "dg-content-classes": "multitext",
+    "dg-pinned": "text",
+    "zachC1": "number",
+    "zachC20": "number"
+  }
+}

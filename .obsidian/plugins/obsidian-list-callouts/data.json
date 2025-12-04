@@ -1,0 +1,52 @@
+[
+  {
+    "color": "255, 214, 0",
+    "char": "&",
+    "icon": "lucide-key"
+  },
+  {
+    "color": "255, 145, 0",
+    "char": "?"
+  },
+  {
+    "color": "255, 23, 68",
+    "char": "!"
+  },
+  {
+    "color": "124, 77, 255",
+    "char": "~",
+    "icon": "lucide-users"
+  },
+  {
+    "color": "0, 184, 212",
+    "char": "@",
+    "icon": "lucide-user"
+  },
+  {
+    "color": "0, 200, 83",
+    "char": "$"
+  },
+  {
+    "color": "158, 158, 158",
+    "char": "%",
+    "icon": "lucide-check"
+  },
+  {
+    "char": "^",
+    "color": "251, 75, 75",
+    "icon": "lucide-swords",
+    "custom": true
+  },
+  {
+    "char": "_",
+    "color": "124, 49, 185",
+    "icon": "lucide-hexagon",
+    "custom": true
+  },
+  {
+    "char": ",",
+    "color": "255, 255, 255",
+    "icon": "lucide-skull",
+    "custom": true
+  }
+]

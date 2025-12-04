@@ -1,0 +1,258 @@
+{
+  "main": {
+    "id": "5324373015726ba8",
+    "type": "split",
+    "children": [
+      {
+        "id": "4509724f8bf84da7",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "e7a7b303c61786dc",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Dashboard.md",
+                "mode": "preview",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Dashboard"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "9e972ef93eb473ec",
+    "type": "split",
+    "children": [
+      {
+        "id": "25fc08cee1bcebfb",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "1265f4c09a0aeb02",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "Search"
+            }
+          },
+          {
+            "id": "3f344f05fb0520a4",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false
+              },
+              "icon": "lucide-folder-closed",
+              "title": "Files"
+            }
+          },
+          {
+            "id": "ae1a485a4e5ddefc",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {},
+              "icon": "lucide-bookmark",
+              "title": "Bookmarks"
+            }
+          }
+        ],
+        "currentTab": 1
+      }
+    ],
+    "direction": "horizontal",
+    "width": 289.5
+  },
+  "right": {
+    "id": "ea282bbb212feb63",
+    "type": "split",
+    "children": [
+      {
+        "id": "b0b8f9223514487b",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "5dcb3f3093219121",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "file": "Dashboard.md",
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": true,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": false
+              },
+              "icon": "links-coming-in",
+              "title": "Backlinks for Dashboard"
+            }
+          },
+          {
+            "id": "05f59e176ce8256e",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "file": "Dashboard.md",
+                "linksCollapsed": false,
+                "unlinkedCollapsed": false
+              },
+              "icon": "links-going-out",
+              "title": "Outgoing links from Dashboard"
+            }
+          },
+          {
+            "id": "fa7182c3f7a94556",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true
+              },
+              "icon": "lucide-tags",
+              "title": "Tags"
+            }
+          },
+          {
+            "id": "77558fb1620c419c",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "file": "Dashboard.md",
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "Outline of Dashboard"
+            }
+          },
+          {
+            "id": "a78ea7f96996f168",
+            "type": "leaf",
+            "state": {
+              "type": "advanced-tables-toolbar",
+              "state": {},
+              "icon": "lucide-ghost",
+              "title": "advanced-tables-toolbar"
+            }
+          },
+          {
+            "id": "a59d450eb9af3df3",
+            "type": "leaf",
+            "state": {
+              "type": "QUICKSHARE_SIDE_VIEW",
+              "state": {},
+              "icon": "lucide-ghost",
+              "title": "QUICKSHARE_SIDE_VIEW"
+            }
+          }
+        ],
+        "currentTab": 1
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300,
+    "collapsed": true
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "homepage:Open homepage": false,
+      "omnisearch:Omnisearch": false,
+      "graph:Open graph view": false,
+      "canvas:Create new canvas": false,
+      "bases:Create new base": false,
+      "switcher:Open quick switcher": false,
+      "command-palette:Open command palette": false,
+      "daily-notes:Open today's daily note": false,
+      "table-editor-obsidian:Advanced Tables Toolbar": false,
+      "templater-obsidian:Templater": false,
+      "callout-manager:Insert Callout": false,
+      "hide-folders:Show hidden folders": false,
+      "janitor:Janitor: scan vault": false,
+      "obsidian-trash-explorer:Open trash explorer": false,
+      "custom-sort:Toggle custom sorting": false,
+      "cmdr:New Building": false,
+      "cmdr:New City": false,
+      "cmdr:New Character": false,
+      "cmdr:New Group": false,
+      "cmdr:New Item": false,
+      "cmdr:New Quest": false,
+      "cmdr:New Session": false,
+      "obsidian-git:Open Git source control": false
+    }
+  },
+  "active": "3f344f05fb0520a4",
+  "lastOpenFiles": [
+    "cryptids-and-villainy-insurance-co",
+    "Dashboard.md",
+    "Session Notes/Session 1.md",
+    "Characters/Harick Dungle.md",
+    "Groups/Cryptids & Villainy Insurance Co..md",
+    "Groups/Citizens of Sears Peak.md",
+    "Characters/Sears Peak/Tina.md",
+    "Groups/P&F Insurance Co..md",
+    "Characters/Sears Peak/Brother Elmrick.md",
+    "Characters/Sears Peak/Constance Noz.md",
+    "Characters/Sears Peak/Quinna Swiftgaze.md",
+    "Characters/Sears Peak/Timothy.md",
+    "Characters/Dixon Muldoon.md",
+    "Characters/Bogz.md",
+    "Characters/Trinton Vorth.md",
+    "Characters/Hulkem Oakaford.md",
+    "Quests/Poisoning At Wind Rest Inn.md",
+    "Locations/Cities/Sears Peak.md",
+    "Locations/Cities/Silverhaven.md",
+    "Locations/Buildings/Wind Rest Inn.md",
+    "Flora & Fauna/Toladiran Snark.md",
+    "Templates/Character.md",
+    "Templates/Session Note.md",
+    "Templates/Creature.md",
+    "Factions",
+    "Templates/Group.md",
+    "Characters/Sears Peak",
+    "Templates/City.md",
+    "Session Notes",
+    "attachments/G5S44yvPHY2zNSvwidsDYo-970-80.jpg",
+    "attachments/golan.png",
+    "attachments/Pasted image 20250717231327.png",
+    "attachments/CoruscantUnderworldPortal-TWJ.png",
+    "attachments/Pasted image 20250619184325.png",
+    "attachments/star-wars-jedi-fallen-order-at-st-fight.jpg",
+    "attachments/Pasted image 20250529222636.png",
+    "attachments/Oscillator_Go_Boom_TFA.png",
+    "attachments/Pasted image 20250508223558.png",
+    "attachments/Pasted image 20250403210236.png",
+    "Characters/Nazren",
+    "Characters/Sith",
+    "Characters/Family",
+    "Session Recaps",
+    "attachments/hyperspace.mp4",
+    "Droids/attachments",
+    "Droids/New folder",
+    "Untitled.canvas"
+  ]
+}

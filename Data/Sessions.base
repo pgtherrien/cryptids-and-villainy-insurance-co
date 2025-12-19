@@ -1,0 +1,50 @@
+formulas:
+  Natural 1's: ian1+john1+mike1+peter1
+  Natural 20's: ian20+john20+mike20+peter20
+views:
+  - type: table
+    name: Table
+    filters:
+      and:
+        - file.inFolder("Session Notes")
+    order:
+      - file.name
+      - ian1
+      - ian20
+      - john1
+      - john20
+      - mike1
+      - mike20
+      - peter1
+      - peter20
+      - file.tags
+    sort:
+      - property: file.name
+        direction: ASC
+  - type: life-tracker
+    name: Charts
+    filters:
+      and:
+        - file.inFolder("Session Notes")
+    order:
+      - formula.Natural 1's
+      - formula.Natural 20's
+    sort:
+      - property: file.name
+        direction: ASC
+    columnConfigs:
+      formula.Natural 1's:
+        - id: cbb815ca-b195-4a6a-929f-c3b15c19c8b8
+          propertyId: formula.Natural 1's
+          visualizationType: line-chart
+          displayName: Natural 1's
+          configuredAt: 1766173866077
+      formula.Natural 20's:
+        - id: cd193d47-057e-47dc-8371-484624a61e85
+          propertyId: formula.Natural 20's
+          visualizationType: area-chart
+          displayName: Natural 20's
+          configuredAt: 1766173640769
+          scale:
+            min: 0
+            max: 10

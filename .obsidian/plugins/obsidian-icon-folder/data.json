@@ -6,11 +6,11 @@
     "emojiStyle": "native",
     "iconColor": null,
     "recentlyUsedIcons": [
+      "LiDatabase",
       "LiUser",
       "LiUsers",
       "SiRoll20",
-      "LiCheck",
-      "RaCrabClaw"
+      "LiCheck"
     ],
     "recentlyUsedIconsSize": 5,
     "rules": [],
@@ -73,5 +73,7 @@
   "Quests/Poisoning At Wind Rest Inn.md": "LiCheck",
   "Session Notes/Session 1.md": "SiRoll20",
   "Groups/P&F Insurance Co..md": "LiUsers",
-  "Characters/Trinton Vorth.md": "LiUser"
+  "Characters/Trinton Vorth.md": "LiUser",
+  "Data": "LiDatabase",
+  "Data/Sessions.base": "SiRoll20"
 }

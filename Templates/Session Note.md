@@ -1,5 +1,5 @@
 ---
-banner: https://i.imgur.com/lnv2DcH.jpeg
+banner: "https://i.imgur.com/lnv2DcH.jpeg"
 cssclasses:
   - dataview-simple-list
   - file_centered
@@ -26,35 +26,29 @@ peter20: 0
 >> [!item] Items Found
 >> 
 
->
+<br/>
 
 > [!dice-rolls]- Dice Rolls
 >
 > <br/>
 >
->> [!column|no-title 3]
+>> [!column|no-title 2]
 >>> [!infobox|wikipedia wtall]
->>> ###### Ian
->>> | Natural 1's | Natural 20's |
+>>> ###### Natural 1’s
+>>> |  |  |
 >>> | :----: | :----: |
->>> | `$= dv.paragraph(dv.current().file.frontmatter.ian1)` | `$= dv.paragraph(dv.current().file.frontmatter.ian20)` | 
+>>> | **Ian** | `$= dv.paragraph(dv.current().file.frontmatter.ian1)` | 
+>>> | **John** | `$= dv.paragraph(dv.current().file.frontmatter.john1)` |
+>>> | **Mike** | `$= dv.paragraph(dv.current().file.frontmatter.mike1)` |
+>>> | **Peter** | `$= dv.paragraph(dv.current().file.frontmatter.peter1)` |
 >>
 >>> [!infobox|wikipedia wtall]
->>> ###### John
->>> | Natural 1's | Natural 20's |
+>>> ###### Natural 20’s
+>>> |  |  |
 >>> | :----: | :----: |
->>> | `$= dv.paragraph(dv.current().file.frontmatter.john1)` | `$= dv.paragraph(dv.current().file.frontmatter.john20)` |
->>>
->>> <br/>
->>> 
->>> ###### Peter
->>> | Natural 1's | Natural 20's |
->>> | :----: | :----: |
->>> | `$= dv.paragraph(dv.current().file.frontmatter.peter1)` | `$= dv.paragraph(dv.current().file.frontmatter.peter20)` |
->>
->>> [!infobox|wikipedia wtall]
->>> ###### Mike
->>> | Natural 1's | Natural 20's |
->>> | :----: | :----: |
->>> | `$= dv.paragraph(dv.current().file.frontmatter.mike1)` | `$= dv.paragraph(dv.current().file.frontmatter.mike20)` |
+>>> | **Ian** | `$= dv.paragraph(dv.current().file.frontmatter.ian20)` | 
+>>> | **John** | `$= dv.paragraph(dv.current().file.frontmatter.john20)` |
+>>> | **Mike** | `$= dv.paragraph(dv.current().file.frontmatter.mike20)` |
+>>> | **Peter** | `$= dv.paragraph(dv.current().file.frontmatter.peter20)` |
 
+- 

@@ -68,7 +68,9 @@
       "Insert Callout",
       "Janitor: scan vault",
       "Toggle custom sorting",
-      "Open quick switcher"
+      "Open quick switcher",
+      "Create new canvas",
+      "Open Git source control"
     ]
   },
   "spacing": 8,
